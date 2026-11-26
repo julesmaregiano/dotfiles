@@ -2,7 +2,8 @@
   "enabledPlugins": {
     "ruby-lsp@claude-plugins-official": true,
     "core@jstack": true,
-    "chauvin@jstack": true
+    "chauvin@jstack": true,
+    "mattpocock-skills@mattpocock": true
   },
   "extraKnownMarketplaces": {
     "jstack": {
