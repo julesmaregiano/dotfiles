@@ -1,9 +1,30 @@
 {
   "enabledPlugins": {
-    "ruby-lsp@claude-plugins-official": true
+    "ruby-lsp@claude-plugins-official": true,
+    "core@jstack": true,
+    "chauvin@jstack": true
+  },
+  "extraKnownMarketplaces": {
+    "jstack": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/julesvon88/code/jstack"
+      }
+    },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    }
   },
   "alwaysThinkingEnabled": false,
   "tui": "fullscreen",
+  "voice": {
+    "enabled": true,
+    "mode": "tap"
+  },
   "theme": "light",
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": true
 }
